@@ -14,7 +14,7 @@
 
 ## Install
 
-In COGNIX[WS]: **Extensions → Install extension**, provide this repository URL or local folder, review permissions and capabilities, and click **Install**. Workspaces containing `compose.yml`, `docker-compose.yml`, or `Dockerfile` activate it automatically unless turned off.
+In COGNIX[WS]: **Extensions → Install extension**, provide this repository URL or local folder, review permissions and capabilities, and click **Install**. Docker starts for this computer after installation, even when you have no workspaces. To turn it off, open **Extensions → Docker → This instance**. Compose files and Dockerfiles still offer **Open in Docker** in workspace files.
 
 ## Development
 
