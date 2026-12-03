@@ -27,6 +27,7 @@ check-release:
 	@echo "release binaries match the source"
 
 test: check-release
+	sh bin/run_test.sh
 	go test -race ./...
 
 clean:
