@@ -5,7 +5,11 @@ set -eu
 EXT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 OS=$(uname -s)
 ARCH=$(uname -m)
-PREBUILT="${EXT_DIR}/bin/cognix-docker-${OS}-${ARCH}"
+PLATFORM="${OS}-${ARCH}"
+case "$PLATFORM" in
+  Linux-arm64) PLATFORM=Linux-aarch64 ;;
+esac
+PREBUILT="${EXT_DIR}/bin/cognix-docker-${PLATFORM}"
 
 if [ -x "${PREBUILT}" ]; then
   exec "${PREBUILT}" "$@"

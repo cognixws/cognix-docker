@@ -598,7 +598,13 @@
     }
   },
   "activation": {
-    "instance": true
+    "files": [
+      "docker-compose.yml",
+      "docker-compose.yaml",
+      "compose.yml",
+      "compose.yaml",
+      "Dockerfile"
+    ]
   },
   "storageProvider": {
     "name": "Docker",
