@@ -23,6 +23,7 @@ check-release:
 	CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -buildvcs=false -ldflags="-s -w" -o .release-check/aarch64 ./cmd/cognix-docker
 	cmp .release-check/x86_64 bin/cognix-docker-Linux-x86_64
 	cmp .release-check/aarch64 bin/cognix-docker-Linux-aarch64
+	rm -f .release-check/x86_64 .release-check/aarch64
 	@echo "release binaries match the source"
 
 test: check-release

@@ -54,7 +54,7 @@
   }
 
   async function api(path, body, attempt = 0) {
-    if (!proc) throw new Error("Open Extensions → Docker → This instance to turn Docker on for this computer.");
+    if (!proc) throw new Error("Turn Docker on in a workspace to manage containers here.");
     let r;
     try {
       r = await proc.request(path, body === undefined
