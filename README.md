@@ -9,7 +9,7 @@
 - **Health monitors & structured diagnosis**: 30/60/300s background stack probes with consecutive-sample hysteresis (`2/3/5` bad samples to open, `2` good samples to resolve) and fact-based `Observation → Hypothesis → Procedure` diagnosis.
 - **Portable agent capabilities (`picode-tools/1`)**: four capability groups (`inspect`, `operate`, `compose`, `maintain`), the `docker-sysadmin` skill, and the multi-CLI **Docker Sysadmin** agent template work across Claude Code, Codex, Antigravity, OpenCode, Grok, Muse Code, Omp, Pi, and Assistants.
 - **Settings ▸ Storage (`storageProvider`)**: reports unused images, build cache, and unused volumes with consumer protection so reviewed items are reclaimed one by one.
-- **Fast binary startup**: the package ships prebuilt Linux binaries (`make release`, x86_64 and aarch64), so a computer without Go runs it. On other computers, the launcher reports the missing executable in the extension log.
+- **Fast binary startup**: the package ships prebuilt Linux and macOS binaries (`make release`, x86-64 and ARM64), so a computer without Go runs it. On other computers, the launcher reports the missing executable in the extension log.
 - **Says why Docker can't be used**: it reaches the engine the `docker` command uses (`DOCKER_HOST`, then the context, then `/var/run/docker.sock`; never another socket), and when it does not answer the panel and the agent tools name the case with one action: not running (rootless included), Docker Desktop not connected to this WSL distribution, no permission, another computer, engine missing, too old. It is the same table as COGNIX[WS]'s Software row (`engine/diagnose.go` is a copy of its `internal/docker/diagnose.go`).
 
 ## Install
